@@ -1,0 +1,76 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#logo1 {
+    width: 700px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+    align-self: center;
+    background-color: bisque
+}
+
+nav ul{
+    text-align: center;
+    margin: 75px 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    list-style-type: none;
+    padding: 0;
+    background-color:bisque;
+    height: 50px;
+    line-height: 50px;
+    font-size: large;
+}
+
+nav li {
+    display: inline-block;
+}
+
+section {
+    display: flex;
+}
+
+article {
+    flex:1;
+    border: 2px solid black;
+    margin: 20px;
+    background-color: bisque;
+    border-radius: 10%;
+}
+
+#image1, #image2, #image3 {
+    height:300px;
+    width:250px;
+    margin:auto;
+    padding-left: 50px;
+    object-fit: fill;
+}
+
+figcaption {
+    text-align: center;
+    margin: right 150px; ;
+}
+
+article h2 {
+    text-align: center;
+}
+
+#menu-link {
+    text-align: center;
+}
+
+div {
+    text-align: center;
+    background-image: url('noodles.jpg');
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#logo2 {
+    width: 100px;
+    height: 100px;
+    margin-left: 30px;
+}
